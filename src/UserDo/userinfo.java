@@ -4,6 +4,7 @@ import java.sql.Date;
 import java.sql.PreparedStatement;
 import java.sql.SQLException;
 
+import javax.swing.JComboBox;
 import javax.swing.JOptionPane;
 
 import java.sql.Connection;
@@ -40,5 +41,13 @@ public void insertStudent(String firstname,String middleName,String surname,int 
 		// TODO Auto-generated catch block
 		e.printStackTrace();
 	}
+}
+
+@Override
+public void insertStudents(String firstname, String middleName, String surname, JComboBox<String> prn, String address,
+		long phone, String email, float class10, float class12, long aadhar, Date sqlDate, String course,
+		String branch) {
+	// TODO Auto-generated method stub
+	
 }
 }

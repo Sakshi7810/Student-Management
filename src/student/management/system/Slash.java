@@ -1,6 +1,8 @@
 package student.management.system;
 
 import java.awt.EventQueue;
+import java.util.logging.Logger;
+
 import javax.swing.ImageIcon;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
